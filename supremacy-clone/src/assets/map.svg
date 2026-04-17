@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1000">
+  <!-- Water bodies -->
+  <path id="water_central_sea"
+        d="M 700 300 L 900 250 L 1100 300 L 1150 450 L 1050 550 L 850 580 L 700 500 Z" />
+  <path id="water_northern_bay"
+        d="M 300 0 L 500 0 L 600 50 L 650 150 L 600 250 L 450 280 L 300 200 L 250 100 Z" />
+
+  <!-- Provinces -->
+  <path id="province_westmark"
+        d="M 0 0 L 300 0 L 300 200 L 250 100 L 0 100 Z" />
+  <path id="province_northvale"
+        d="M 500 0 L 800 0 L 800 150 L 700 200 L 650 150 L 600 50 Z" />
+  <path id="province_ironhold"
+        d="M 800 0 L 1100 0 L 1100 150 L 900 250 L 800 150 Z" />
+  <path id="province_stormreach"
+        d="M 1100 0 L 1400 0 L 1400 200 L 1300 300 L 1100 300 L 1100 150 Z" />
+  <path id="province_dawnshire"
+        d="M 1400 0 L 1700 0 L 1700 250 L 1500 350 L 1400 200 Z" />
+  <path id="province_ashford"
+        d="M 1700 0 L 2000 0 L 2000 350 L 1800 400 L 1700 250 Z" />
+  <path id="province_silverwood"
+        d="M 0 100 L 250 100 L 300 200 L 450 280 L 600 250 L 700 300 L 700 500 L 500 600 L 200 550 L 0 400 Z" />
+  <path id="province_greenfield"
+        d="M 700 200 L 800 150 L 900 250 L 700 300 Z" />
+  <path id="province_thornwall"
+        d="M 900 250 L 1100 150 L 1100 300 L 1150 450 L 1050 550 L 850 580 L 700 500 L 700 300 Z" />
+  <path id="province_highcrest"
+        d="M 1100 300 L 1300 300 L 1400 200 L 1500 350 L 1400 500 L 1200 550 L 1150 450 Z" />
+  <path id="province_sunhaven"
+        d="M 1500 350 L 1700 250 L 1800 400 L 2000 350 L 2000 600 L 1700 650 L 1400 500 Z" />
+  <path id="province_mistmoor"
+        d="M 0 400 L 200 550 L 500 600 L 700 500 L 850 580 L 1050 550 L 1200 550 L 1400 500 L 1700 650 L 2000 600 L 2000 1000 L 0 1000 Z" />
+</svg>
